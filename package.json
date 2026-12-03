@@ -1,5 +1,5 @@
 {
-  "name": "@zkzwilliamzhou/mui-compat-layer",
+  "name": "@zkz-william/mui-compat-layer",
   "version": "0.1.0",
   "description": "Compatibility layer that maps Material UI v5 components to Radix UI primitives, providing automatic theming, migration utilities, and fallback implementations for teams migrating away from MUI",
   "main": "dist/index.js",
