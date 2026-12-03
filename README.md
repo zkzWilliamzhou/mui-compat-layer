@@ -1,5 +1,7 @@
 # MUI Compat Layer
 
+> **Install note (2026-12-03):** this project is not yet published to npm/PyPI. Install directly from GitHub until the first registry release.
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.0+-blue.svg)](https://www.typescriptlang.org/)
 [![React](https://img.shields.io/badge/React-18+-blue.svg)](https://react.dev/)
@@ -22,7 +24,7 @@ MUI Compat Layer makes it easy to migrate from Material UI to Radix UI by provid
 
 ```bash
 # Install
-npm install mui-compat-layer @radix-ui/themes
+npm installNone github:zkzWilliamzhou/mui-compat-layer @radix-ui/themes
 
 # Run migration on your project
 npx mui-compat-layer --project ./my-app --verbose
@@ -46,7 +48,7 @@ npx mui-compat-layer --project ./my-app --dry-run --verbose
 ## 📦 Installation
 
 ```bash
-npm install mui-compat-layer @radix-ui/themes
+npm installNone github:zkzWilliamzhou/mui-compat-layer @radix-ui/themes
 ```
 
 Peer dependencies:
